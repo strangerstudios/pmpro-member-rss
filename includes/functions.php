@@ -523,7 +523,7 @@ add_action( 'deleted_user_meta', 'pmpromrss_clear_key_cache', 10, 4 );
  *
  * The key is internal data. WordPress and other plugins can check this before showing or editing a user's meta.
  *
- * @since TBD
+ * @since 1.0.2
  *
  * @param bool   $protected Whether the meta key is protected.
  * @param string $meta_key  The meta key.
