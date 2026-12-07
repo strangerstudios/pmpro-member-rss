@@ -518,6 +518,26 @@ add_action( 'added_user_meta', 'pmpromrss_clear_key_cache', 10, 4 );
 add_action( 'updated_user_meta', 'pmpromrss_clear_key_cache', 10, 4 );
 add_action( 'deleted_user_meta', 'pmpromrss_clear_key_cache', 10, 4 );
 
+/**
+ * Mark the member RSS key user meta as protected.
+ *
+ * The key is internal data. WordPress and other plugins can check this before showing or editing a user's meta.
+ *
+ * @since TBD
+ *
+ * @param bool   $protected Whether the meta key is protected.
+ * @param string $meta_key  The meta key.
+ * @param string $meta_type The type of object the meta is for, such as post or user.
+ * @return bool
+ */
+function pmpromrss_is_protected_meta( $protected, $meta_key, $meta_type ) {
+	if ( 'user' === $meta_type && 'pmpromrss_key' === $meta_key ) {
+		return true;
+	}
+	return $protected;
+}
+add_filter( 'is_protected_meta', 'pmpromrss_is_protected_meta', 10, 3 );
+
 /*
  * Generates the member key after the level has changed
  *
