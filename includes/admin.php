@@ -207,7 +207,7 @@ function pmpromrss_pmpro_member_links_bottom() {
 	}
 
 	//show links to RSS feeds (format is title => url)
-	$feeds = apply_filters("pmpromrss_feeds", array( "Recent Posts Feed" => get_bloginfo('rss_url') ) );
+	$feeds = apply_filters( 'pmpromrss_feeds', array( __( 'Recent Posts Feed', 'pmpro-member-rss' ) => get_bloginfo( 'rss_url' ) ) );
 
 	//show URLs
 	foreach( $feeds as $title => $feed ) {
