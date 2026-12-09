@@ -131,10 +131,12 @@ function pmpromrss_render_frontend_feed_authentication( $user_id, $regen_args ) 
 											'<code>?memberkey=' . esc_html( pmpromrss_getMemberKey( $user_id ) ) . '</code>'
 										);
 								endif;
+								echo ' ';
 							endif;
 
 							if ( $basic_auth_enabled && $memberkey_as_password ) :
 								esc_html_e( 'Use your username and this RSS key as the password when authenticating with Basic Auth.', 'pmpro-member-rss' );
+								echo ' ';
 							endif;
 
 							esc_html_e( 'You can regenerate your key at any time. Regenerating it will invalidate the previous key.', 'pmpro-member-rss' ); 
@@ -275,10 +277,12 @@ function pmpromrss_memberkeys_profile( $user ) {
 											esc_html__( 'Members can add %s to the feed URLs to authenticate.', 'pmpro-member-rss' ),
 											'<code>?memberkey=' . esc_html( pmpromrss_getMemberKey( $user->ID ) ) . '</code>'
 										);
+								echo ' ';
 							endif;
 
 							if ( $basic_auth_enabled && $memberkey_as_password ) :
 								esc_html_e( "This key can be used as the password for Basic Auth with the member's username.", 'pmpro-member-rss' );
+								echo ' ';
 							endif;
 
 							esc_html_e( 'Regenerating the key will invalidate the previous key.', 'pmpro-member-rss' );
