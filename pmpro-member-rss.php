@@ -3,7 +3,7 @@
  * Plugin Name: Paid Memberships Pro - Member RSS Add On
  * Plugin URI: https://www.paidmembershipspro.com/add-ons/pmpro-member-rss/
  * Description: Create Member-Specific RSS Feeds for Paid Memberships Pro
- * Version: 1.0.2
+ * Version: 1.0.3
  * Author: Stranger Studios
  * Author URI: http://www.strangerstudios.com
  * Text Domain: pmpro-member-rss
@@ -20,7 +20,7 @@
 */
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-define( 'PMPROMRSS_VERSION', '1.0.2' );
+define( 'PMPROMRSS_VERSION', '1.0.3' );
 define( 'PMPROMRSS_DIR', dirname( __FILE__ ) );
 
 require_once( PMPROMRSS_DIR . '/includes/functions.php' );

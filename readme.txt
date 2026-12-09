@@ -2,8 +2,8 @@
 Contributors: strangerstudios
 Tags: rss, feed, blubrry, powerpress, podcasts, podcasting, paid memberships pro, secure, protect, lock
 Requires at least: 3.5
-Tested up to: 7.1
-Stable tag: 1.0.2
+Tested up to: 7.2
+Stable tag: 1.0.3
 
 Create Member-Specific RSS Feeds for Paid Memberships Pro
 
@@ -48,6 +48,11 @@ Please post it in the issues section of GitHub and we'll fix it as soon as we ca
 Please visit our premium support site at http://www.paidmembershipspro.com for more documentation and our support forums.
 
 == Changelog ==
+= 1.0.3 - 2026-12-09 =
+* BUG FIX: Fixed the Docs and plugin site links on the Plugins page. #27 (@kimcoleman)
+* BUG FIX: The "Recent Posts Feed" label on the Membership Account page is now translatable. #28 (@kimcoleman)
+* BUG FIX: Added missing spaces between sentences in the RSS key hint text. #29 (@dparker1005)
+
 = 1.0.2 - 2026-12-07 =
 * SECURITY: The `pmpromrss_key` user meta is now marked as protected so it is hidden from tools that list or edit user meta. #26 (@dparker1005)
 
