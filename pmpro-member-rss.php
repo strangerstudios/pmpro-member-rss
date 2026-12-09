@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Paid Memberships Pro - Member RSS Add On
- * Plugin URI: http://www.paidmembershipspro.com/wp/pmpro-member-rss/
+ * Plugin URI: https://www.paidmembershipspro.com/add-ons/pmpro-member-rss/
  * Description: Create Member-Specific RSS Feeds for Paid Memberships Pro
  * Version: 1.0.2
  * Author: Stranger Studios
@@ -47,7 +47,7 @@ add_action( 'plugins_loaded', 'pmpromrss_load_plugin_textdomain' );
 function pmpromrss_plugin_row_meta( $links, $file ) {
 	if( strpos( $file, 'pmpro-member-rss.php' ) !== false ) {
 		$new_links = array(
-			'<a href="' . esc_url( 'https://www.paidmembershipspro.com/add-ons/member-rss/' ) . '" title="' . esc_attr__( 'View Documentation', 'pmpro-member-rss' ) . '">' . esc_html__( 'Docs', 'pmpro-member-rss' ) . '</a>',
+			'<a href="' . esc_url( 'https://www.paidmembershipspro.com/add-ons/pmpro-member-rss/' ) . '" title="' . esc_attr__( 'View Documentation', 'pmpro-member-rss' ) . '">' . esc_html__( 'Docs', 'pmpro-member-rss' ) . '</a>',
 			'<a href="' . esc_url( 'https://www.paidmembershipspro.com/support/' ) . '" title="' . esc_attr__( 'Visit Customer Support Forum', 'pmpro-member-rss' ) . '">' . esc_html__( 'Support', 'pmpro-member-rss' ) . '</a>',
 		);
 		$links = array_merge( $links, $new_links );
