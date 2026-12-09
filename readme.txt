@@ -28,7 +28,7 @@ Features:
 * Add or remove as many RSS feed links as you want.
 
 When the plugin is active, a link will be created under the Member Links section of every members' Membership Account page with the memberkey attached.
-This special RSS feed will only contain membership restricted content which that user has access to, and filter out the rest (including unprotected posts).
+This special RSS feed includes your unprotected posts plus the membership restricted content that member has access to. Restricted content the member can't access is still hidden.
 
 Additional RSS feeds can be added with the pmpromrss_feeds filter. See example here: https://gist.github.com/messica/960b6365905a91a2a68b
 
@@ -58,7 +58,7 @@ Please visit our premium support site at http://www.paidmembershipspro.com for m
 = 1.0 - 2026-04-08 =
 * FEATURE: Added "Allow Memberkey as Basic Auth Password" setting. Members can use their memberkey as the password field in Basic Authentication, allowing RSS readers without application password support to authenticate securely.
 * FEATURE: Added "Disable Memberkey in URL" setting. When enabled, feed authentication via the memberkey URL parameter is blocked and members must use Basic Authentication instead.
-* FEATURE: Added `[pmpromrss_feeds]` shortcode and "Member RSS Feeds" PMPro page setting. Provides a dedicated member-facing page for feed management, key display, regeneration, and authentication guidance.
+* FEATURE: Added `[pmpro_member_rss]` shortcode and "Member RSS Feeds" PMPro page setting. Provides a dedicated member-facing page for feed management, key display, regeneration, and authentication guidance.
 * ENHANCEMENT: When the feeds page is configured, the Membership Account page "Member RSS Feed" links to the dedicated page instead of inline feed URLs.
 * ENHANCEMENT: Updated the regenerate key confirmation to mention that RSS readers will need to be updated.
 * ENHANCEMENT: Improved messaging/hint around the Feed Authentication settings to clarify how to authenticate RSS feeds, including both Edit Member Panel and Frontend instructions.
