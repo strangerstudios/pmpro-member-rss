@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-07T15:44:05+00:00\n"
-"Project-Id-Version: Paid Memberships Pro - Member RSS Add On 1.0.2\n"
+"POT-Creation-Date: 2026-12-09T18:07:47+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Member RSS Add On 1.0.3\n"
 "Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-member-rss\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: pmpro-member-rss.php:4
-msgid "http://www.paidmembershipspro.com/wp/pmpro-member-rss/"
+msgid "https://www.paidmembershipspro.com/add-ons/pmpro-member-rss/"
 msgstr ""
 
 #. Description of the plugin
@@ -44,7 +44,7 @@ msgid "Member RSS"
 msgstr ""
 
 #: includes/admin.php:103
-#: includes/admin.php:254
+#: includes/admin.php:256
 msgid "Feed Authentication"
 msgstr ""
 
@@ -76,158 +76,159 @@ msgstr ""
 msgid "Add %s to the feed URLs to authenticate."
 msgstr ""
 
-#: includes/admin.php:137
+#: includes/admin.php:138
 msgid "Use your username and this RSS key as the password when authenticating with Basic Auth."
 msgstr ""
 
-#: includes/admin.php:140
+#: includes/admin.php:142
 msgid "You can regenerate your key at any time. Regenerating it will invalidate the previous key."
 msgstr ""
 
-#: includes/admin.php:148
+#: includes/admin.php:150
 msgid "Regenerating your key will immediately break any RSS readers currently using the key-based URL. You'll need to update those readers with your new feed URL. Continue?"
 msgstr ""
 
-#: includes/admin.php:149
-#: includes/admin.php:269
+#: includes/admin.php:151
+#: includes/admin.php:271
 msgid "Regenerate Key"
 msgstr ""
 
-#: includes/admin.php:182
-#: includes/admin.php:439
+#: includes/admin.php:184
+#: includes/admin.php:443
 msgid "A new RSS key has been generated. Update any RSS readers that were using the old feed URL."
 msgstr ""
 
-#: includes/admin.php:184
-#: includes/admin.php:441
+#: includes/admin.php:186
+#: includes/admin.php:445
 msgid "Invalid request. Please try again."
 msgstr ""
 
-#: includes/admin.php:186
-#: includes/admin.php:443
+#: includes/admin.php:188
+#: includes/admin.php:447
 msgid "You do not have permission to regenerate this key."
 msgstr ""
 
-#: includes/admin.php:204
-#: includes/admin.php:391
+#: includes/admin.php:206
+#: includes/admin.php:395
 msgid "Member RSS Feeds"
 msgstr ""
 
+#: includes/admin.php:212
+#: includes/admin.php:450
+msgid "Recent Posts Feed"
+msgstr ""
+
 #. translators: %s is a link to the user's profile page
-#: includes/admin.php:260
+#: includes/admin.php:262
 #, php-format
 msgid "This member must use a WordPress Application Password to access RSS feeds. They can create one on their %s."
 msgstr ""
 
-#: includes/admin.php:261
+#: includes/admin.php:263
 msgid "profile page"
 msgstr ""
 
-#: includes/admin.php:266
+#: includes/admin.php:268
 msgid "RSS Key"
 msgstr ""
 
-#: includes/admin.php:269
+#: includes/admin.php:271
 msgid "Are you sure you want to regenerate this user's key?"
 msgstr ""
 
 #. translators: %s is the memberkey query parameter shown as inline code
-#: includes/admin.php:275
+#: includes/admin.php:277
 #, php-format
 msgid "Members can add %s to the feed URLs to authenticate."
 msgstr ""
 
-#: includes/admin.php:281
+#: includes/admin.php:284
 msgid "This key can be used as the password for Basic Auth with the member's username."
 msgstr ""
 
-#: includes/admin.php:284
+#: includes/admin.php:288
 msgid "Regenerating the key will invalidate the previous key."
 msgstr ""
 
-#: includes/admin.php:309
+#: includes/admin.php:313
 msgid "Invalid nonce for regen. Try again."
 msgstr ""
 
-#: includes/admin.php:325
+#: includes/admin.php:329
 msgid "A new key has been generated."
 msgstr ""
 
-#: includes/admin.php:346
+#: includes/admin.php:350
 msgid "No - members use the memberkey URL to access their feeds (default)"
 msgstr ""
 
-#: includes/admin.php:347
+#: includes/admin.php:351
 msgid "Yes - allow members to authenticate using HTTP Basic Authentication"
 msgstr ""
 
-#: includes/admin.php:349
+#: includes/admin.php:353
 msgid "Enable Basic Auth for RSS Feeds"
 msgstr ""
 
-#: includes/admin.php:350
+#: includes/admin.php:354
 #, php-format
 msgid "Allow members to authenticate their RSS reader when the %s parameter is set."
 msgstr ""
 
-#: includes/admin.php:358
+#: includes/admin.php:362
 msgid "No - members must use a WordPress Application Password (default)"
 msgstr ""
 
-#: includes/admin.php:359
+#: includes/admin.php:363
 msgid "Yes - allow members to use their member RSS key as the Basic Auth password"
 msgstr ""
 
-#: includes/admin.php:361
+#: includes/admin.php:365
 msgid "Allow memberkey as Basic Auth Password"
 msgstr ""
 
-#: includes/admin.php:362
+#: includes/admin.php:366
 #, php-format
 msgid "When enabled, members can enter their username and member RSS key (%s) as the Basic Auth password."
 msgstr ""
 
-#: includes/admin.php:370
+#: includes/admin.php:374
 msgid "No - allow feed access via the memberkey in URL (default)"
 msgstr ""
 
-#: includes/admin.php:371
+#: includes/admin.php:375
 msgid "Yes - require Basic Auth for all feed access"
 msgstr ""
 
-#: includes/admin.php:373
+#: includes/admin.php:377
 msgid "Disable memberkey in URL"
 msgstr ""
 
-#: includes/admin.php:374
+#: includes/admin.php:378
 msgid "When enabled, members must use Basic Authentication to access their RSS feeds. The memberkey URL parameter will no longer work. Requires \"Enable Basic Auth for RSS Feeds\" to be enabled."
 msgstr ""
 
-#: includes/admin.php:393
+#: includes/admin.php:397
 msgid "Include the [pmpro_member_rss] shortcode."
 msgstr ""
 
-#: includes/admin.php:425
+#: includes/admin.php:429
 msgid "You must be logged in to view your RSS feeds."
 msgstr ""
 
-#: includes/admin.php:432
+#: includes/admin.php:436
 msgid "You must have an active membership to access RSS feeds."
 msgstr ""
 
-#: includes/admin.php:446
-msgid "Recent Posts Feed"
-msgstr ""
-
-#: includes/admin.php:463
+#: includes/admin.php:467
 msgid "Your RSS Feeds"
 msgstr ""
 
-#: includes/admin.php:466
+#: includes/admin.php:470
 msgid "Copy a feed URL into your RSS reader to access your member content."
 msgstr ""
 
-#: includes/admin.php:486
+#: includes/admin.php:490
 msgid "View Your Membership Account &rarr;"
 msgstr ""
 
